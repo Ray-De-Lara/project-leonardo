@@ -1,0 +1,7 @@
+Hoy 30/06/2026 despues de ayer en mi cumpleaños estar cansado de no encontrar trabajo que mi empresa no genera lo que esperaba, estar estancado, que el gobierno mexicano no me pudo dar una beca para la maestria aqui
+en mi Pais tan bonito, pero si da becas a quienes no la merecen, decidí buscar ayuda en otro país, investigando vi que Italia ofrece muchas becas para talento que no es aprovechado en su país, no es por huir de mi país porque aqui esta todo lo que amo ¡mi familia! pero el pais no me deja crecer, no me aceptan en ningun trabajo, menosprecian mis capacidades, tengo amigos que estan viviendo el sueño de irse a otro pais, yo me estanco en alcohol y en el no hacer nada para cambiar mi vida, hasta hoy comenzando el plan a ITALIA 2027 es una metam, no un sueño, lo haré para mejorar como persona seguir mis ideales seguir aprendiendo que es algo
+que me encanta, abrir las puertas del mundo, enfrentarme a nuevos retos.
+Quiero aprovechar al mundo aprender mejorar, superarme llevar a Ray a que sea la mejor version de si mismo antes que nos gane el tiempo, nos volvemos viejos.
+Me imagino dentro de 5 años no sufriendo por dinero apoyando a mi familia desde Italia, con mi maestria terminada, investigando o trabajando en algo que me guste que no se me complique y que sea muy bueno en eso.
+Sacrificaré lo mas preciado que tengo como lo mencione anteriormente, mi familia, el poco recurso economico que tengo, mi comodidad, mis amigos, sacrificare el confort de estar donde nada presenta un reto para ir a 
+competir contra el mundo.
