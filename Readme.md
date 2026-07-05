@@ -1,6 +1,6 @@
 # Project Leonardo
 
-Project Leonardo is my long-term journey to become a robotics engineer.
+Project Leonardo is my long-term journey to get a master degree in mechatronics.
 
 This repository contains my study materials, engineering notebook, programming exercises, mathematics notes, English practice, portfolio, and everything related to my preparation for studying Mechatronics Engineering in Italy.
 
